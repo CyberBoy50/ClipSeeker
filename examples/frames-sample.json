@@ -1,0 +1,111 @@
+{
+  "duration": 600.0,
+  "shots": [
+    {
+      "end": 20.0,
+      "energy": 0.5,
+      "face_x": 0.5,
+      "faces": 1,
+      "id": "shot-001",
+      "keywords": [
+        "intro"
+      ],
+      "speech_density": 0.9,
+      "start": 0.0,
+      "text": "Welcome back to FleetZone, today we talk about security tools."
+    },
+    {
+      "end": 55.0,
+      "energy": 0.8,
+      "face_x": 0.48,
+      "faces": 1,
+      "id": "shot-002",
+      "keywords": [
+        "ai",
+        "tools"
+      ],
+      "speech_density": 0.95,
+      "start": 20.0,
+      "text": "The secret nobody tells you about AI tools is that the free ones leak your data."
+    },
+    {
+      "end": 70.0,
+      "energy": 0.2,
+      "faces": 0,
+      "id": "shot-003",
+      "keywords": [],
+      "speech_density": 0.3,
+      "start": 55.0,
+      "text": ""
+    },
+    {
+      "end": 125.0,
+      "energy": 0.6,
+      "face_x": 0.55,
+      "faces": 1,
+      "id": "shot-004",
+      "keywords": [
+        "security",
+        "mistake"
+      ],
+      "speech_density": 0.85,
+      "start": 70.0,
+      "text": "Stop making this one mistake with your passwords, it takes thirty seconds to fix."
+    },
+    {
+      "end": 160.0,
+      "energy": 0.9,
+      "faces": 0,
+      "id": "shot-005",
+      "keywords": [
+        "gaming"
+      ],
+      "speech_density": 0.6,
+      "start": 125.0,
+      "text": "And then the whole lobby went crazy, best clutch of the night."
+    },
+    {
+      "end": 200.0,
+      "energy": 0.7,
+      "face_x": 0.5,
+      "faces": 2,
+      "id": "shot-006",
+      "keywords": [
+        "youtube",
+        "growth"
+      ],
+      "speech_density": 0.95,
+      "start": 160.0,
+      "text": "How I grew my channel from zero to one thousand subscribers in ninety days."
+    },
+    {
+      "end": 215.0,
+      "energy": 0.6,
+      "faces": 1,
+      "id": "shot-007",
+      "keywords": [
+        "tip"
+      ],
+      "speech_density": 0.9,
+      "start": 200.0,
+      "text": "Quick tip, always check the link before you click it."
+    },
+    {
+      "end": 280.0,
+      "energy": 0.5,
+      "face_x": 0.45,
+      "faces": 1,
+      "id": "shot-008",
+      "keywords": [
+        "tools",
+        "review"
+      ],
+      "speech_density": 0.8,
+      "start": 215.0,
+      "text": "Here is my honest review of the five new security tools we built this week."
+    }
+  ],
+  "source": "fleetzone-podcast-ep12.mp4",
+  "source_height": 1080,
+  "source_width": 1920
+}

@@ -1,0 +1,20 @@
+{
+  "language": "roman-urdu",
+  "segments": [
+    {
+      "end": 24.5,
+      "start": 20.0,
+      "text": "AI tools ka sab se bara secret yeh hai"
+    },
+    {
+      "end": 29.0,
+      "start": 24.5,
+      "text": "ke free tools aap ka data leak kar dete hain."
+    },
+    {
+      "end": 35.5,
+      "start": 29.0,
+      "text": "Is liye hamesha check karo ke tool kya upload kar raha hai."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "language": "en",
+  "segments": [
+    {
+      "end": 24.5,
+      "start": 20.0,
+      "text": "The secret nobody tells you about AI tools"
+    },
+    {
+      "end": 29.0,
+      "start": 24.5,
+      "text": "is that the free ones leak your data."
+    },
+    {
+      "end": 35.5,
+      "start": 29.0,
+      "text": "Always check what a tool uploads before you trust it with your files."
+    },
+    {
+      "end": 40.0,
+      "start": 35.5,
+      "text": "That one habit will save your channel one day."
+    }
+  ]
+}
